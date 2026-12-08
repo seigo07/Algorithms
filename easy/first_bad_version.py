@@ -21,8 +21,7 @@ def first_bad_version(n):
     while left < right:
 
         # 中間値を計算
-        mid = left + (right - left) // 2
-        print(mid)
+        mid = (left + right) // 2
         
         if is_bad_version(mid):
             # 中間バージョンがバッドバージョンの場合、左半分に絞る e.g. 1 ~ 5 -> 1 ~ right(3) に絞る
