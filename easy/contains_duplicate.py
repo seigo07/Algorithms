@@ -1,7 +1,10 @@
+
 # 整数配列の中に、同じ値が2回以上登場するかを判定
+
 # 時間・空間計算量：O(n) 
+
+
 def contains_duplicate(nums: list[int]) -> bool:
-    # setは重複を保持しないため、要素数が減れば重複がある
     return len(nums) != len(set(nums))
 
 
