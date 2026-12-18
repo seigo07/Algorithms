@@ -1,5 +1,17 @@
+
 # 二分木subRootと同じ構造・値を持つ部分木が、二分木rootの中に存在するか判定
-# 時間計算量：最悪 O(N × M) 空間計算量：最悪 O(N + M) Nはrootのノード数 MはsubRootのノード数
+
+# DFS + 再帰
+
+# 1. rootの現在のノードを確認する
+# 2. 現在のノードを起点とする木とsubRootを比較する
+# 3. 完全に一致すればTrueを返す
+# 4. 一致しなければ左部分木・右部分木を再帰的に探索する
+# 5. 一致する部分木がなければFalseを返す
+
+# 時間計算量：最悪 O(n * m) 空間計算量：最悪 O(h) 
+# n rootのノード数 m subRootのノード数 h rootの高さ
+
 
 class TreeNode:
     def __init__(self, val=0, left=None, right=None):
