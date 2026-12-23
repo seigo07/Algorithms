@@ -12,9 +12,9 @@
 
 
 def missing_number(nums):
-    n = len(nums)                 # 配列の要素数
-    total = n * (n + 1) // 2     # 0〜n の合計
-    return total - sum(nums)     # 欠けている数字を返す
+    n = len(nums)
+    total = n * (n + 1) // 2     # 本来あるべき数値の合計
+    return total - sum(nums)     # 実際の配列の合計との差分を返す
 
 
 # 実行例
